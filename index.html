@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#236765">
+  <title>هفته‌نگار | پیگیری عادت‌های هفتگی</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div><h1>هفته‌نگار</h1><p>قدم‌های کوچک، تغییرهای بزرگ</p></div>
+      </div>
+      <div class="week-chip"><span class="calendar-dot">▦</span><span id="week-range">این هفته</span></div>
+    </header>
+
+    <section class="stats" aria-label="آمار هفتگی">
+      <article class="stat-card main-stat">
+        <div class="stat-heading"><span>پیشرفت این هفته</span><span class="stat-symbol">↗</span></div>
+        <div class="progress-number"><strong id="overall-percent">۰٪</strong><span id="overall-count">۰ از ۰ روز</span></div>
+        <div class="progress-track"><div id="overall-bar" class="progress-fill"></div></div>
+        <p class="stat-foot">هر روز، یک قدم به جلو</p>
+      </article>
+      <article class="stat-card streak-stat">
+        <div class="stat-heading"><span>بهترین استمرار</span><span class="mini-icon">✦</span></div>
+        <div class="small-number"><strong id="best-streak">۰</strong><span>روز متوالی</span></div>
+        <p class="stat-foot">بیشترین روزهای پشت سر هم</p>
+      </article>
+      <article class="stat-card today-stat">
+        <div class="stat-heading"><span>امروز</span><span class="mini-icon">◷</span></div>
+        <div class="small-number"><strong id="today-count">۰/۰</strong><span>عادت انجام‌شده</span></div>
+        <p class="stat-foot" id="today-label">ادامه بده!</p>
+      </article>
+    </section>
+
+    <section class="add-section" aria-label="افزودن عادت">
+      <form id="habit-form" class="add-form">
+        <label class="sr-only" for="habit-input">نام عادت جدید</label>
+        <input id="habit-input" type="text" maxlength="60" placeholder="مثلاً: ۲۰ دقیقه مطالعه" autocomplete="off">
+        <button type="submit" class="add-button"><span>＋</span> افزودن عادت</button>
+      </form>
+      <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="board" aria-label="فهرست عادت‌ها">
+      <div class="board-heading"><div><h2>عادت‌های من</h2><p>هر تیک کوچک، یک موفقیت است.</p></div><span id="habit-total" class="habit-total">۰ عادت</span></div>
+      <div id="habit-list" class="habit-list"></div>
+      <div id="empty-state" class="empty-state">
+        <div class="empty-art">✧</div><h3>هنوز عادتی ثبت نکردی</h3><p>اولین عادتت رو اضافه کن و هفته‌ات رو بساز.</p>
+      </div>
+      <div class="board-footer"><span>اطلاعاتت روی همین دستگاه ذخیره می‌شود.</span><button id="reset-button" class="reset-button" type="button">↻ بازنشانی هفته</button></div>
+    </section>
+    <footer class="footer">ساخته‌شده با دقت و استمرار <span>♥</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
